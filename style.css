@@ -1,3 +1,5 @@
+@charset "UTF-8";
+
 :root{
     --global-font-family: Montserrat, sans-serif;
 	font-feature-settings: 'liga' 1, 'calt' 1;
